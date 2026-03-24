@@ -46,6 +46,10 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --fluid-padding: var(--fluid-padding);
+  --fluid-radius: var(--fluid-radius);
+  --other-nav-height: var(--other-nav-height);
+  --gap-section: var(--gap-section);
 }
 
 :root {
@@ -73,6 +77,10 @@
   --chart-4: oklch(0.553 0.195 38.402);
   --chart-5: oklch(0.47 0.157 37.304);
   --radius: 0.875rem;
+  --fluid-padding: clamp(1 * 1rem, ((1 - ((2.5 - 1) / (90 - 22.5) * 22.5)) * 1rem + ((2.5 - 1) / (90 - 22.5)) * 100vw), 2.5 * 1rem);
+  --fluid-radius: clamp(1 * 1rem, ((1 - ((1 - 1) / (90 - 22.5) * 22.5)) * 1rem + ((1 - 1) / (90 - 22.5)) * 100vw), 1 * 1rem);
+  --other-nav-height: clamp(4.375 * 1rem, ((4.375 - ((4.5 - 4.375) / (90 - 22.5) * 22.5)) * 1rem + ((4.5 - 4.375) / (90 - 22.5)) * 100vw), 4.5 * 1rem);
+  --gap-section: clamp(1.5 * 1rem, ((1.5 - ((2 - 1.5) / (90 - 22.5) * 22.5)) * 1rem + ((2 - 1.5) / (90 - 22.5)) * 100vw), 2 * 1rem);
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.646 0.222 41.116);
