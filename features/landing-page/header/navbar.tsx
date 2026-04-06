@@ -21,7 +21,7 @@ const COLORS = [
   { name: "Purple", hex: "#9D00FF", text: "#3b0066" },
   { name: "Blue", hex: "#4682B4", text: "#1a3347" },
   { name: "Strawberry", hex: "#FA5053", text: "#5c181a" },
-  { name: "Green", hex: "#00FF00", text: "#14532d" },
+  { name: "Green", hex: "#2E6F40", text: "#14532d" },
 ] as const;
 
 function applyPrimaryCss(hex: string, primaryText: string) {
@@ -55,7 +55,7 @@ export function Navbar() {
     <div className="pt-6 fixed w-full z-50">
       <div className="max-w-[1540px] w-full mx-auto relative flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-bold font-heading hover:text-primary transition-all duration-300 cursor-pointer text-primary mix-blend-difference">
+          <h1 className="text-xl font-bold font-heading hover:text-primary transition-all duration-300 cursor-pointer text-primary-text mix-blend-difference px-3 py-2 rounded-full bg-white/50 backdrop-blur-sm">
             ginger . rocks
           </h1>
         </div>
@@ -95,7 +95,7 @@ export function Navbar() {
             );
           })}
         </div>
-        <div className="flex items-center gap-5">
+        <div className="flex items-center gap-5 bg-white/50 backdrop-blur-sm px-5 py-4 rounded-full">
           <ul className="flex items-center gap-4 text-lg">
             {NAVITEMS.map((items) => (
               <li
