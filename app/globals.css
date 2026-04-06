@@ -35,6 +35,7 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
+  --color-primary-text: var(--primary-text);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -60,6 +61,7 @@
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
   --primary: oklch(0.553 0.195 38.402);
+  --primary-text: oklch(34.287% 0.10372 37.975);
   --primary-foreground: oklch(0.98 0.016 73.684);
   --secondary: oklch(0.967 0.001 286.375);
   --secondary-foreground: oklch(0.21 0.006 285.885);
@@ -133,6 +135,17 @@
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
+    @apply relative font-sans;
   }
+}
+
+
+.rounded-top{
+  height: 1550%;
+  width: 120%;
+  position: absolute;
+  border-radius: 50% 50% 0 0 ;
+  background-color: var(--primary);
+   z-index: 1;
+   left: -10%;
 }
